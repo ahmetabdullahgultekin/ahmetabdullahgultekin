@@ -17,10 +17,10 @@ Candidate Researcher @ TÜBİTAK BİLGEM
 **EN** — I build research-grade backend systems and look past the code to a
 system's architecture, scalability, and operational impact. I'm a **Computer
 Engineer** and a Candidate Researcher at **TÜBİTAK BİLGEM**, with an Erasmus+
-semester at **IPCA** (Braga, Portugal). My work spans distributed backends —
+semester at **IPCA** (Braga, Portugal). My work spans distributed backends -
 Java/Spring Boot on PostgreSQL, Apache Solr for retrieval, Hazelcast for
 distributed caching, Fluent Bit → Loki + Grafana for observability, Docker for
-delivery — alongside biometric ML and real-time C++ vision/3D. I lead
+delivery - alongside biometric ML and real-time C++ vision/3D. I lead
 [FIVUCSAS](https://fivucsas.com), a multi-tenant biometric authentication
 platform published under the **RollingCat Software** name, and self-host my
 services on a Hetzner box behind Traefik.
