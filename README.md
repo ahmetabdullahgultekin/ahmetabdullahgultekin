@@ -4,7 +4,7 @@
 
 **Computer Science Engineer · R&D & Software Architecture**
 
-**Computer Engineer & Researcher**
+Candidate Researcher @ TÜBİTAK BİLGEM
 
 [Portfolio](https://ahmetabdullah.gultek.in) · [LinkedIn](https://www.linkedin.com/in/ahmet-abdullah-gultekin) · [RollingCat Software](https://rollingcatsoftware.com) · [Email](mailto:ahmetabdullahgultekin@gmail.com)
 
