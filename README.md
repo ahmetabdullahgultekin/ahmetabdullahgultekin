@@ -18,24 +18,23 @@
 system's architecture, scalability, and operational impact. I'm a **Computer
 Engineer** and a Candidate Researcher at **TÜBİTAK BİLGEM**, with an Erasmus+
 semester at **IPCA** (Braga, Portugal). My work spans distributed backends —
-Java/Spring Boot on PostgreSQL,
-Apache Solr for retrieval, Hazelcast for distributed caching, Fluent Bit → Loki +
-Grafana for observability, Docker for delivery — alongside biometric ML and
-real-time C++ vision/3D. I lead [FIVUCSAS](https://fivucsas.com), a multi-tenant
-biometric authentication platform published under the **RollingCat Software**
-name, and self-host my services on a Hetzner box behind Traefik.
+Java/Spring Boot on PostgreSQL, Apache Solr for retrieval, Hazelcast for
+distributed caching, Fluent Bit → Loki + Grafana for observability, Docker for
+delivery — alongside biometric ML and real-time C++ vision/3D. I lead
+[FIVUCSAS](https://fivucsas.com), a multi-tenant biometric authentication
+platform published under the **RollingCat Software** name, and self-host my
+services on a Hetzner box behind Traefik.
 
 **TR** — Araştırma düzeyinde arka uç sistemleri geliştiriyorum; kodun ötesine
 bakıp bir sistemin mimarisini, ölçeklenebilirliğini ve operasyonel etkisini
 önemsiyorum. **TÜBİTAK BİLGEM**'de Aday Araştırmacı ve **Bilgisayar
 Mühendisi**yim; bir dönemimi Erasmus+ ile **IPCA**'da (Braga, Portekiz)
-geçirdim. Çalışmalarım
-dağıtık arka uçlardan (PostgreSQL üzerinde Java/Spring Boot, arama için Apache
-Solr, dağıtık önbellek için Hazelcast, gözlemlenebilirlik için Fluent Bit → Loki
-+ Grafana, teslim için Docker) biyometrik ML ve gerçek zamanlı C++ görü/3B'ye
-uzanıyor. **RollingCat Software** çatısı altında yayımladığım çok kiracılı
-biyometrik kimlik doğrulama platformu [FIVUCSAS](https://fivucsas.com)'a
-liderlik ediyorum.
+geçirdim. Çalışmalarım dağıtık arka uçlardan (PostgreSQL üzerinde Java/Spring
+Boot, arama için Apache Solr, dağıtık önbellek için Hazelcast,
+gözlemlenebilirlik için Fluent Bit → Loki + Grafana, teslim için Docker)
+biyometrik ML ve gerçek zamanlı C++ görü/3B'ye uzanıyor. **RollingCat Software**
+çatısı altında yayımladığım çok kiracılı biyometrik kimlik doğrulama platformu
+[FIVUCSAS](https://fivucsas.com)'a liderlik ediyorum.
 
 ## Selected projects
 
