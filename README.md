@@ -2,73 +2,124 @@
 
 # Ahmet Abdullah Gültekin
 
-**Computer Science Engineer · R&D & Software Architecture**
+**Identity systems, backend platforms, applied ML**
 
-Candidate Researcher @ TÜBİTAK BİLGEM · Final-year Computer Engineering @ Marmara University (June 2026)
+Computer Science R&D Engineer at **TÜBİTAK BİLGEM** · MSc Computer Engineering, **Marmara University**
 
-[Portfolio](https://ahmetabdullah.gultek.in) · [LinkedIn](https://www.linkedin.com/in/ahmet-abdullah-gultekin) · [RollingCat Software](https://rollingcatsoftware.com) · [Email](mailto:ahmetabdullahgultekin@gmail.com)
+[Portfolio](https://ahmetabdullah.gultek.in) · [Writing](https://ahmetabdullah.gultek.in/writing/) · [LinkedIn](https://www.linkedin.com/in/ahmet-abdullah-gultekin) · [ORCID](https://orcid.org/0009-0007-0373-2812) · [Email](mailto:ahmetabdullahgultekin@gmail.com)
 
 </div>
 
 ---
 
-## About
+I build identity and backend systems that run in production, and I write up what I learn. Most of my work sits where authentication, distributed backends and applied ML meet. I lead FIVUCSAS, a multi-tenant biometric identity platform published under RollingCat Software.
 
-**EN** — I build research-grade backend systems and look past the code to a
-system's architecture, scalability, and operational impact. I'm a Candidate
-Researcher at **TÜBİTAK BİLGEM**, graduating Computer Engineering at **Marmara
-University** in June 2026, with an Erasmus+ semester at **IPCA** (Braga,
-Portugal). My work spans distributed backends — Java/Spring Boot on PostgreSQL,
-Apache Solr for retrieval, Hazelcast for distributed caching, Fluent Bit → Loki +
-Grafana for observability, Docker for delivery — alongside biometric ML and
-real-time C++ vision/3D. I lead [FIVUCSAS](https://fivucsas.com), a multi-tenant
-biometric authentication platform published under the **RollingCat Software**
-name, and self-host my services on a Hetzner box behind Traefik.
+## Featured work
 
-**TR** — Araştırma düzeyinde arka uç sistemleri geliştiriyorum; kodun ötesine
-bakıp bir sistemin mimarisini, ölçeklenebilirliğini ve operasyonel etkisini
-önemsiyorum. **TÜBİTAK BİLGEM**'de Aday Araştırmacıyım; **Marmara
-Üniversitesi** Bilgisayar Mühendisliği'nden Haziran 2026'da mezun oluyorum; bir
-dönemimi Erasmus+ ile **IPCA**'da (Braga, Portekiz) geçirdim. Çalışmalarım
-dağıtık arka uçlardan (PostgreSQL üzerinde Java/Spring Boot, arama için Apache
-Solr, dağıtık önbellek için Hazelcast, gözlemlenebilirlik için Fluent Bit → Loki
-+ Grafana, teslim için Docker) biyometrik ML ve gerçek zamanlı C++ görü/3B'ye
-uzanıyor. **RollingCat Software** çatısı altında yayımladığım çok kiracılı
-biyometrik kimlik doğrulama platformu [FIVUCSAS](https://fivucsas.com)'a
-liderlik ediyorum.
+<table>
+<tr>
+<td width="55%" valign="top">
 
-## Selected projects
+<h3><a href="https://github.com/Rollingcat-Software/FIVUCSAS">FIVUCSAS</a></h3>
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| **FIVUCSAS** | [Face & Identity Verification Using Cloud-based SaaS](https://fivucsas.com) — multi-tenant biometric auth: 10 auth methods, OAuth 2.0 / OIDC, embeddable widget | Spring Boot · React · Kotlin Multiplatform · FastAPI · PostgreSQL |
-| [**Mizan**](https://github.com/ahmetabdullahgultekin/Mizan) | High-precision Quranic text-analysis engine — letter/word counts + Abjad, verified against Tanzil | Python · NLP · BM25 · pgvector |
-| [**Muhabbet**](https://github.com/ahmetabdullahgultekin/Muhabbet) | Privacy-first, KVKK-compliant Turkish messaging platform | Kotlin · Spring Boot · WebSocket |
-| [**Sarnıç**](https://github.com/ahmetabdullahgultekin/Sarnic) | Multi-tenant school-scheduling platform (Timefold solver) | Java · Spring Boot · React · PostgreSQL |
-| [**Trainvoc**](https://github.com/ahmetabdullahgultekin/Trainvoc) | Multiplayer EN–TR vocabulary trainer (backend · mobile · web) | Kotlin Multiplatform · Spring Boot · React |
-| [**Share-Agent**](https://github.com/ahmetabdullahgultekin/Share-Agent) | BIST stock analyzer — real-time tracking, stop-loss monitoring | Python · FastAPI |
+<p>Multi-tenant face and identity verification for products that need strong authentication without building an identity team. The platform runs an OAuth 2.0 / OIDC server, composes ten authentication methods into tenant-defined MFA flows, and adds active liveness.</p>
 
-**Live:** [fivucsas.com](https://fivucsas.com) · [rollingcatsoftware.com](https://rollingcatsoftware.com) · [ahmetabdullah.gultek.in](https://ahmetabdullah.gultek.in)
+<p><strong>Status:</strong> In production at <a href="https://fivucsas.com">fivucsas.com</a><br />
+<strong>Stack:</strong> Spring Boot, FastAPI, React, Kotlin</p>
 
-## Tech stack
+</td>
+<td width="45%" valign="top">
 
-**Languages** — Java · Kotlin · Python · TypeScript · JavaScript · C++ · C · Solidity
+<img src="https://raw.githubusercontent.com/Rollingcat-Software/FIVUCSAS/master/docs-site/book/public/img/c4-container.svg" alt="FIVUCSAS container architecture" width="100%" />
 
-**Backend & data** — Spring Boot · FastAPI · Node.js · PostgreSQL · Apache Solr · Hazelcast · Redis · Microsoft SQL Server
+</td>
+</tr>
+<tr>
+<td valign="top">
 
-**Infra & observability** — Docker · Traefik · Fluent Bit · Loki · Grafana · Linux · Git · GCP · AWS · Firebase
+<h3><a href="https://github.com/Rollingcat-Software/identity-core-api">identity-core-api</a></h3>
 
-**Frontend** — React · Angular · Astro · Next.js · Tailwind · HTML/CSS
+<p>The Java 21 identity service behind FIVUCSAS: OAuth 2.0 / OIDC with PKCE and JWKS, ten authentication methods, multi-tenant RBAC and tenant-defined MFA.</p>
 
-**Mobile** — Kotlin Multiplatform · Jetpack Compose
+<p><strong>Status:</strong> Active<br />
+<strong>Stack:</strong> Java 21, Spring Boot, PostgreSQL, Redis</p>
 
-**ML & vision** — Python (pandas · NumPy · scikit-learn) · PyTorch · OpenCV · OpenGL
+</td>
+<td valign="top">
+
+<h3><a href="https://github.com/ahmetabdullahgultekin/Trainvoc">Trainvoc</a></h3>
+
+<p>A vocabulary learning ecosystem across three surfaces: an Android app with 11 games and spaced repetition, a React multiplayer web client, and a Spring Boot game server.</p>
+
+<p><strong>Status:</strong> Latest release v1.3.2<br />
+<strong>Stack:</strong> Kotlin, Jetpack Compose, React, Java 21</p>
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+<h3><a href="https://github.com/ahmetabdullahgultekin/Muhabbet">Muhabbet</a></h3>
+
+<p>A privacy-first, KVKK-oriented messaging platform in Kotlin end to end, from the Spring Boot modular monolith to the Compose Multiplatform mobile client.</p>
+
+<p><strong>Status:</strong> Latest release v0.3.10<br />
+<strong>Stack:</strong> Kotlin, Spring Boot, Compose Multiplatform</p>
+
+</td>
+<td valign="top">
+
+<h3><a href="https://github.com/ahmetabdullahgultekin/Mizan">Mizan</a></h3>
+
+<p>A Quranic text analysis engine with letter, word and Abjad counts verified against Tanzil, plus semantic search over the corpus.</p>
+
+<p><strong>Status:</strong> Active<br />
+<strong>Stack:</strong> Python, FastAPI, PostgreSQL, sentence-transformers</p>
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+<h3><a href="https://github.com/ahmetabdullahgultekin/btk-datathon-2026">BTK Datathon 2026</a></h3>
+
+<p>Private leaderboard 4th of 579 with MSE 81.6322. The solution combines generator-aware features, BERTurk and multilingual text models, and a 23-member stacking ensemble.</p>
+
+<p><strong>Status:</strong> 2026 competition<br />
+<strong>Stack:</strong> Python, CatBoost, LightGBM, XGBoost</p>
+
+</td>
+</tr>
+</table>
+
+## Current focus
+
+I am in the MSc Computer Engineering program at Marmara University, after a BSc in Computer Engineering at the same university in 2026. My coursework includes vehicular networks, game theory and data mining.
+
+Two papers on FIVUCSAS are in preparation, one for IEEE TIFS and one for IEEE T-BIOM.
+
+## Also
+
+- **Sarnıç**, a multi-tenant school timetabling platform with an OR-Tools CP-SAT solver. It replaced a 24-sheet Excel workbook and runs in daily use at a Turkish education institution. The code is private.
+- **Blind Puppeteers**, an Unreal Engine horror game built with The Directors for Epic MegaJam 2026. Private for now.
+- Five technical posts on FIVUCSAS, Mizan, Muhabbet, Sarnıç and Share Agent are on the [portfolio](https://ahmetabdullah.gultek.in/writing/).
+
+## Stack
+
+| Layer | Tools |
+| --- | --- |
+| Backend | Java 21, Spring Boot, Kotlin, Python, FastAPI |
+| Data | PostgreSQL, Redis, pgvector |
+| Clients | Kotlin Multiplatform, Compose Multiplatform, Jetpack Compose, React, TypeScript |
+| ML and vision | PyTorch, scikit-learn, OpenCV, DeepFace, MediaPipe |
+| Ops | Docker, Traefik, Linux |
+
+## Contact
+
+Open to research collaborations in biometrics, identity and applied ML.
+
+[ahmetabdullahgultekin@gmail.com](mailto:ahmetabdullahgultekin@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ahmet-abdullah-gultekin) · [Portfolio](https://ahmetabdullah.gultek.in)
 
 ---
 
-<div align="center">
-
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=ahmetabdullahgultekin&show_icons=true&hide_title=true&hide_border=true&include_all_commits=true&count_private=true&theme=graywhite)](https://github.com/ahmetabdullahgultekin)
-[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ahmetabdullahgultekin&layout=compact&langs_count=8&hide_border=true&theme=graywhite)](https://github.com/ahmetabdullahgultekin)
-
-</div>
+<sub>Türkçe: Biyometrik kimlik, arka uç platformları ve uygulamalı makine öğrenmesi üzerine çalışıyorum. Ayrıntılar için portfolyoma bakabilirsiniz: [ahmetabdullah.gultek.in/tr](https://ahmetabdullah.gultek.in/tr)</sub>
