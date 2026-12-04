@@ -94,8 +94,6 @@ I build identity and backend systems that run in production, and I write up what
 
 ## Current focus
 
-At TÜBİTAK BİLGEM I work on simulation and real-time 3D in C++ and Unreal Engine.
-
 I am in the MSc Computer Engineering program at Marmara University, after a BSc in Computer Engineering at the same university in 2026. My coursework includes vehicular networks, game theory and data mining.
 
 Two papers on FIVUCSAS are in preparation, one for IEEE TIFS and one for IEEE T-BIOM.
