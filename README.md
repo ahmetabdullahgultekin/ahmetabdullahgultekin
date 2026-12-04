@@ -4,7 +4,7 @@
 
 **Identity systems, backend platforms, applied ML**
 
-Candidate Researcher at **TÜBİTAK BİLGEM** · MSc Computer Engineering, **Marmara University**
+Computer Science R&D Engineer at **TÜBİTAK BİLGEM** · MSc Computer Engineering, **Marmara University**
 
 [Portfolio](https://ahmetabdullah.gultek.in) · [Writing](https://ahmetabdullah.gultek.in/writing/) · [LinkedIn](https://www.linkedin.com/in/ahmet-abdullah-gultekin) · [ORCID](https://orcid.org/0009-0007-0373-2812) · [Email](mailto:ahmetabdullahgultekin@gmail.com)
 
@@ -94,9 +94,9 @@ I build identity and backend systems that run in production, and I write up what
 
 ## Current focus
 
-I work on backend and search infrastructure at TÜBİTAK BİLGEM: Apache Solr, PostgreSQL, Hazelcast, Docker, and observability with Fluent Bit into Loki and Grafana.
+At TÜBİTAK BİLGEM I work on simulation and real-time 3D in C++ and Unreal Engine.
 
-I am in the MSc Computer Engineering program at Marmara University. My coursework includes vehicular networks, game theory and data mining.
+I am in the MSc Computer Engineering program at Marmara University, after a BSc in Computer Engineering at the same university in 2026. My coursework includes vehicular networks, game theory and data mining.
 
 Two papers on FIVUCSAS are in preparation, one for IEEE TIFS and one for IEEE T-BIOM.
 
@@ -111,10 +111,10 @@ Two papers on FIVUCSAS are in preparation, one for IEEE TIFS and one for IEEE T-
 | Layer | Tools |
 | --- | --- |
 | Backend | Java 21, Spring Boot, Kotlin, Python, FastAPI |
-| Data and search | PostgreSQL, Apache Solr, Hazelcast, Redis, pgvector |
+| Data | PostgreSQL, Redis, pgvector |
 | Clients | Kotlin Multiplatform, Compose Multiplatform, Jetpack Compose, React, TypeScript |
 | ML and vision | PyTorch, scikit-learn, OpenCV, DeepFace, MediaPipe |
-| Ops | Docker, Traefik, Fluent Bit, Loki, Grafana, Linux |
+| Ops | Docker, Traefik, Linux |
 
 ## Contact
 

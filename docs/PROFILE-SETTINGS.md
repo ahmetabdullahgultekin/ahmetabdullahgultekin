@@ -6,7 +6,7 @@ Proposed account fields and pinned repositories for [@ahmetabdullahgultekin](htt
 
 | Field | Proposed value | Why |
 | --- | --- | --- |
-| Bio | `Computer engineer at TÜBİTAK BİLGEM · biometric identity, backend platforms, applied ML` | 87 of 160 characters. Names the domains, not only the job title. |
+| Bio | `Computer Science R&D Engineer at TÜBİTAK BİLGEM · biometric identity, backend platforms, applied ML` | 99 of 160 characters. Names the domains, not only the job title. |
 | Company | `@Rollingcat-Software` | Links the organisation that publishes FIVUCSAS. Replace with `TÜBİTAK BİLGEM` only if employer visibility matters more than the product link. |
 | Location | `Türkiye` | True and stable. Add a city only if the owner wants it public. |
 | Website | `https://ahmetabdullah.gultek.in` | Already live in English and Turkish. Keep. |
