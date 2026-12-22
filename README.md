@@ -47,40 +47,6 @@ I build identity and backend systems that run in production, and I write up what
 </td>
 <td valign="top">
 
-<h3><a href="https://github.com/ahmetabdullahgultekin/Trainvoc">Trainvoc</a></h3>
-
-<p>A vocabulary learning ecosystem across three surfaces: an Android app with 11 games and spaced repetition, a React multiplayer web client, and a Spring Boot game server.</p>
-
-<p><strong>Status:</strong> Latest release v1.3.2<br />
-<strong>Stack:</strong> Kotlin, Jetpack Compose, React, Java 21</p>
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-<h3><a href="https://github.com/ahmetabdullahgultekin/Muhabbet">Muhabbet</a></h3>
-
-<p>A privacy-first, KVKK-oriented messaging platform in Kotlin end to end, from the Spring Boot modular monolith to the Compose Multiplatform mobile client.</p>
-
-<p><strong>Status:</strong> Latest release v0.3.10<br />
-<strong>Stack:</strong> Kotlin, Spring Boot, Compose Multiplatform</p>
-
-</td>
-<td valign="top">
-
-<h3><a href="https://github.com/ahmetabdullahgultekin/Mizan">Mizan</a></h3>
-
-<p>A Quranic text analysis engine with letter, word and Abjad counts verified against Tanzil, plus semantic search over the corpus.</p>
-
-<p><strong>Status:</strong> Active<br />
-<strong>Stack:</strong> Python, FastAPI, PostgreSQL, sentence-transformers</p>
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
 <h3><a href="https://github.com/ahmetabdullahgultekin/btk-datathon-2026">BTK Datathon 2026</a></h3>
 
 <p>Private leaderboard 4th of 579 with MSE 81.6322. The solution combines generator-aware features, BERTurk and multilingual text models, and a 23-member stacking ensemble.</p>
@@ -102,7 +68,7 @@ Two papers on FIVUCSAS are in preparation, one for IEEE TIFS and one for IEEE T-
 
 - **Sarnıç**, a multi-tenant school timetabling platform with an OR-Tools CP-SAT solver. It replaced a 24-sheet Excel workbook and runs in daily use at a Turkish education institution. The code is private.
 - **Blind Puppeteers**, an Unreal Engine horror game built with The Directors for Epic MegaJam 2026. Private for now.
-- Five technical posts on FIVUCSAS, Mizan, Muhabbet, Sarnıç and Share Agent are on the [portfolio](https://ahmetabdullah.gultek.in/writing/).
+- Technical posts on FIVUCSAS, Sarnıç and Share Agent are on the [portfolio](https://ahmetabdullah.gultek.in/writing/).
 
 ## Stack
 
