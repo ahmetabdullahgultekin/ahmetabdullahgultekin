@@ -67,7 +67,6 @@ Two papers on FIVUCSAS are in preparation, one for IEEE TIFS and one for IEEE T-
 ## Also
 
 - **Sarnıç**, a multi-tenant school timetabling platform with an OR-Tools CP-SAT solver. It replaced a 24-sheet Excel workbook and runs in daily use at a Turkish education institution. The code is private.
-- **Blind Puppeteers**, an Unreal Engine horror game built with The Directors for Epic MegaJam 2026. Private for now.
 - Technical posts on FIVUCSAS, Sarnıç and Share Agent are on the [portfolio](https://ahmetabdullah.gultek.in/writing/).
 
 ## Stack
