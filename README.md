@@ -6,13 +6,13 @@
 
 Computer Science R&D Engineer at **TÜBİTAK BİLGEM** · MSc Computer Engineering, **Marmara University**
 
-[Portfolio](https://ahmetabdullah.gultek.in) · [Writing](https://ahmetabdullah.gultek.in/writing/) · [LinkedIn](https://www.linkedin.com/in/ahmet-abdullah-gultekin) · [ORCID](https://orcid.org/0009-0007-0373-2812) · [Email](mailto:ahmetabdullahgultekin@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/ahmet-abdullah-gultekin) · [ORCID](https://orcid.org/0009-0007-0373-2812) · [Email](mailto:ahmetabdullahgultekin@gmail.com)
 
 </div>
 
 ---
 
-I build identity and backend systems that run in production, and I write up what I learn. Most of my work sits where authentication, distributed backends and applied ML meet. I lead FIVUCSAS, a multi-tenant biometric identity platform published under RollingCat Software.
+I build identity and backend systems, and I write up what I learn. Most of my work sits where authentication, distributed backends and applied ML meet. I lead FIVUCSAS, a multi-tenant biometric identity platform published under RollingCat Software.
 
 ## Featured work
 
@@ -24,7 +24,7 @@ I build identity and backend systems that run in production, and I write up what
 
 <p>Multi-tenant face and identity verification for products that need strong authentication without building an identity team. The platform runs an OAuth 2.0 / OIDC server, composes ten authentication methods into tenant-defined MFA flows, and adds active liveness.</p>
 
-<p><strong>Status:</strong> In production at <a href="https://fivucsas.com">fivucsas.com</a><br />
+<p><strong>Status:</strong> Finished, working project, <a href="https://fivucsas.com">fivucsas.com</a><br />
 <strong>Stack:</strong> Spring Boot, FastAPI, React, Kotlin</p>
 
 </td>
@@ -62,13 +62,6 @@ I build identity and backend systems that run in production, and I write up what
 
 I am in the MSc Computer Engineering program at Marmara University, after a BSc in Computer Engineering at the same university in 2026. My coursework includes vehicular networks, game theory and data mining.
 
-Two papers on FIVUCSAS are in preparation, one for IEEE TIFS and one for IEEE T-BIOM.
-
-## Also
-
-- **Sarnıç**, a multi-tenant school timetabling platform with an OR-Tools CP-SAT solver. It replaced a 24-sheet Excel workbook and runs in daily use at a Turkish education institution. The code is private.
-- Technical posts on FIVUCSAS, Sarnıç and Share Agent are on the [portfolio](https://ahmetabdullah.gultek.in/writing/).
-
 ## Stack
 
 | Layer | Tools |
@@ -83,8 +76,8 @@ Two papers on FIVUCSAS are in preparation, one for IEEE TIFS and one for IEEE T-
 
 Open to research collaborations in biometrics, identity and applied ML.
 
-[ahmetabdullahgultekin@gmail.com](mailto:ahmetabdullahgultekin@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ahmet-abdullah-gultekin) · [Portfolio](https://ahmetabdullah.gultek.in)
+[ahmetabdullahgultekin@gmail.com](mailto:ahmetabdullahgultekin@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ahmet-abdullah-gultekin)
 
 ---
 
-<sub>Türkçe: Biyometrik kimlik, arka uç platformları ve uygulamalı makine öğrenmesi üzerine çalışıyorum. Ayrıntılar için portfolyoma bakabilirsiniz: [ahmetabdullah.gultek.in/tr](https://ahmetabdullah.gultek.in/tr)</sub>
+<sub>Türkçe: Biyometrik kimlik, arka uç platformları ve uygulamalı makine öğrenmesi üzerine çalışıyorum.</sub>
